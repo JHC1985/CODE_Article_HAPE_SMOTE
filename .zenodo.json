@@ -1,0 +1,26 @@
+{
+  "upload_type": "software",
+  "title": "CODE_Article_HAPE_SMOTE: Optimized Machine Learning Diagnostic Model for High-Altitude Pulmonary Edema Using Clinical Characteristics (SMOTE + Random Forest)",
+  "description": "<p>Source code (Python script and Jupyter notebook) and datasets supporting the article <em>Optimized Machine Learning Diagnostic Model for High-Altitude Pulmonary Edema Using Clinical Characteristics</em>.</p><p>The analysis integrates clinical data from Andean (Zumbahua, Ecuador, 3,508 m) and Himalayan (Lhasa, China, 3,650 m) populations, selects variables with L1-regularised (LASSO) logistic regression, balances classes with the Synthetic Minority Oversampling Technique (SMOTE) and classifies HAPE with a Random Forest. Variables: gender, age, BMI, oxygen saturation (SP), diastolic pressure (DP), hemoglobin (HGB), red blood cell count (RBC) and MCHC. The final model (eight variables + SMOTE) reached an AUC of 0.86.</p><p>Contents: randomforestclassifier_HAPE.py, RandomForestClassifier_HAPE.ipynb, Raw_Data_ (1).csv (full clinical variables), consolidated_data.csv (eight selected variables and outcome Yhape).</p>",
+  "creators": [
+    {"name": "Cruz, Jonathan", "affiliation": "Yachay University for Experimental Technology and Research (Yachay Tech)"},
+    {"name": "Ballaz, Santiago J.", "affiliation": "Yachay University for Experimental Technology and Research (Yachay Tech)"},
+    {"name": "Navas, Paulo", "affiliation": "Yachay University for Experimental Technology and Research (Yachay Tech)"},
+    {"name": "Ramírez-Cando, Lenin", "affiliation": "Yachay University for Experimental Technology and Research (Yachay Tech)", "orcid": "0000-0002-4855-4796"}
+  ],
+  "keywords": [
+    "High-altitude pulmonary edema",
+    "HAPE",
+    "Machine learning",
+    "Random Forest",
+    "SMOTE",
+    "Class imbalance",
+    "Hypoxia",
+    "Hemoglobin",
+    "Diastolic pressure",
+    "Risk assessment"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng"
+}

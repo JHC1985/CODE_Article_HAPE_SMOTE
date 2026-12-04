@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "CODE_Article_HAPE_SMOTE: Optimized Machine Learning Diagnostic Model for High-Altitude Pulmonary Edema Using Clinical Characteristics"
+type: software
+authors:
+  - family-names: Cruz
+    given-names: Jonathan
+    affiliation: "Yachay Tech"
+  - family-names: Ballaz
+    given-names: Santiago J.
+    affiliation: "Yachay Tech"
+  - family-names: Navas
+    given-names: Paulo
+    affiliation: "Yachay Tech"
+  - family-names: Ramírez-Cando
+    given-names: Lenin
+    affiliation: "Yachay Tech"
+    orcid: "https://orcid.org/0000-0002-4855-4796"
+repository-code: "https://github.com/JHC1985/CODE_Article_HAPE_SMOTE"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-04"
+keywords:
+  - HAPE
+  - machine learning
+  - SMOTE
+  - random forest
+# Después de publicar en Zenodo, añade aquí:
+# doi: 10.5281/zenodo.XXXXXXX
